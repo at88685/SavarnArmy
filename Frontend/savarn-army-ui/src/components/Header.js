@@ -54,11 +54,11 @@ const Header = () => {
               {HEADER_TEXT.member}
             </Link>
           </Button>
-          <Link to="/donate-now" style={{ textDecoration: 'none' }}>
+          {/* <Link to="/donate-now" style={{ textDecoration: 'none' }}>
             <DonateButton>
               {HEADER_TEXT.donate}
             </DonateButton>
-          </Link>
+          </Link> */}
         </Box>
         {/* Mobile/Tablet Donate + Hamburger */}
         <Box
@@ -122,7 +122,7 @@ const Header = () => {
               </Link>
             </ListItemButton>
           </ListItem>
-          <ListItem disablePadding className="header-drawer-donate-listitem">
+          {/* <ListItem disablePadding className="header-drawer-donate-listitem">
             <ListItemButton onClick={() => setDrawerOpen(false)}>
             <Link to='donate-now' style={{ color: 'inherit', textDecoration: 'none', width: '100%', textAlign: 'center' }}>
             <DonateButton fullWidth>
@@ -132,7 +132,7 @@ const Header = () => {
             </DonateButton>
              </Link>
              </ListItemButton>
-          </ListItem>
+          </ListItem> */}
         </List>
       </Drawer>
     </AppBar>
