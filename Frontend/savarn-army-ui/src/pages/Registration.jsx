@@ -59,7 +59,6 @@ function Registration() {
   };
 
   // Add payment amount and Razorpay loader
-  const PAYMENT_AMOUNT = 100; // amount in paise (1.20 INR) — update as needed
   const PAYMENT_CURRENCY = 'INR';
   const CREATE_ORDER_URL = `${baseURL}/create-orders`;
   const REGISTER_USER_URL = `${baseURL}/register-user`; // update to your real endpoint
@@ -174,7 +173,7 @@ function Registration() {
       setLoadingMessage('Creating payment order...');
       setLoading(true);
       const orderPayload = {
-        amount: PAYMENT_AMOUNT,
+        amount: paymentAmount,
         receipt: `rcpt_${Date.now()}`,
         purpose: 'membership',
         name: form.fullName,
