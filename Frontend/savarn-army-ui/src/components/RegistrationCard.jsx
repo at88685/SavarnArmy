@@ -7,7 +7,6 @@ import {
   HeaderLogo,
   HeaderText,
   HeaderTitle,
-  HeaderSubtitle,
   CardBody,
   UserAvatar,
   UserDetails,
@@ -100,7 +99,6 @@ const RegistrationCard = ({ userData }) => {
           <HeaderLogo src={logo} alt="Logo" />
           <HeaderText>
             <HeaderTitle>SAWARN ARMY CARD</HeaderTitle>
-            <HeaderSubtitle>Sawarn Seva Nyas, Regd. 10/020</HeaderSubtitle>
           </HeaderText>
           <HeaderLogo src={logo2} alt="Right Logo" />
         </CardHeader>
